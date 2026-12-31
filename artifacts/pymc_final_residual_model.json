@@ -1,0 +1,24 @@
+{
+  "bayesian_model": "P2_SEARCH",
+  "holiday_features": [
+    "EASTER",
+    "CHRISTMAS_POST"
+  ],
+  "shock_dates": {
+    "SHOCK_20160516": "2016-05-16",
+    "SHOCK_20170501": "2017-05-01",
+    "SHOCK_20171225": "2017-12-25"
+  },
+  "ols_coefficients": {
+    "const": -35556.36592327976,
+    "EASTER": 728682.2984864147,
+    "CHRISTMAS_POST": 373621.74484767544,
+    "SHOCK_20160516": 994390.5276069702,
+    "SHOCK_20170501": 1004093.1206501594,
+    "SHOCK_20171225": 940577.0324514341
+  },
+  "ar1_coefficient": 0.28070142955159283,
+  "ar1_trend": "n",
+  "evaluation_weeks": 207,
+  "evaluation_type": "in_sample_one_step_ahead"
+}

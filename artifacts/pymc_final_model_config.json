@@ -1,0 +1,129 @@
+{
+  "model_id": "P2_SEARCH",
+  "dataset": "dt_simulated_weekly_processed.csv",
+  "n_weeks": 208,
+  "target": "revenue",
+  "channels": [
+    "tv_S",
+    "ooh_S",
+    "print_S",
+    "facebook_S",
+    "search_S"
+  ],
+  "controls": [
+    "newsletter",
+    "event1",
+    "event2"
+  ],
+  "spend_columns": [
+    "tv_S",
+    "ooh_S",
+    "print_S",
+    "facebook_S",
+    "search_S"
+  ],
+  "revenue_scale": 1822142.7724358975,
+  "media_scale": {
+    "tv_S": 21205.426666666666,
+    "ooh_S": 66413.86666666667,
+    "print_S": 7174.711111111107,
+    "facebook_S": 3648.4715034240835,
+    "search_S": 6053.333333333333
+  },
+  "adstock_config": {
+    "tv_S": {
+      "l_max": 26,
+      "alpha_a": 3,
+      "alpha_b": 3
+    },
+    "ooh_S": {
+      "l_max": 26,
+      "alpha_a": 3,
+      "alpha_b": 3
+    },
+    "print_S": {
+      "l_max": 13,
+      "alpha_a": 2,
+      "alpha_b": 4
+    },
+    "facebook_S": {
+      "l_max": 13,
+      "alpha_a": 2,
+      "alpha_b": 4
+    },
+    "search_S": {
+      "l_max": 4,
+      "alpha_a": 2,
+      "alpha_b": 8
+    }
+  },
+  "hill_config": {
+    "tv_S": {
+      "kappa_mu": 0.0,
+      "kappa_sigma": 0.5,
+      "slope": 1.0
+    },
+    "ooh_S": {
+      "kappa_mu": 0.0,
+      "kappa_sigma": 0.5,
+      "slope": 1.0
+    },
+    "print_S": {
+      "kappa_mu": 0.0,
+      "kappa_sigma": 0.5,
+      "slope": 1.0
+    },
+    "facebook_S": {
+      "kappa_mu": 0.0,
+      "kappa_sigma": 0.5,
+      "slope": 1.0
+    },
+    "search_S": {
+      "kappa_mu": 0.0,
+      "kappa_sigma": 0.5,
+      "slope": 1.0
+    }
+  },
+  "fixed_slopes": {
+    "tv_S": 1.5,
+    "facebook_S": 1.06
+  },
+  "roas_config": {
+    "tv_S": {
+      "mean": 7.5,
+      "cv": 1.0,
+      "mu": 1.668329430262292,
+      "sigma": 0.8325546111576977
+    },
+    "ooh_S": {
+      "mean": 5.0,
+      "cv": 1.0,
+      "mu": 1.2628643221541278,
+      "sigma": 0.8325546111576977
+    },
+    "print_S": {
+      "mean": 3.75,
+      "cv": 1.0,
+      "mu": 0.9751822497023469,
+      "sigma": 0.8325546111576977
+    },
+    "facebook_S": {
+      "mean": 3.625,
+      "cv": 0.5,
+      "mu": 1.1762825126495333,
+      "sigma": 0.47238072707743883
+    },
+    "search_S": {
+      "mean": 4.5,
+      "cv": 0.5,
+      "mu": 1.3925056211191693,
+      "sigma": 0.47238072707743883
+    }
+  },
+  "fourier": {
+    "enabled": true,
+    "period": 52,
+    "harmonics": 2
+  },
+  "posterior_file": "pymc_final_p2_search.nc"
+}

@@ -1,0 +1,32 @@
+# ============================================================
+# Python Environment & Temporary Files
+# ============================================================
+
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# ============================================================
+# Bayesian MMM Experimental Artifacts
+# Keep all challenger posteriors locally
+# ============================================================
+
+artifacts/pymc_roas_*.nc
+
+# ============================================================
+# Intermediate Analysis Outputs
+# ============================================================
+
+outputs/facebook_search_quarterly_trends.csv
+
+# ============================================================
+# Local Backups & Temporary Files
+# ============================================================
+
+*.bak
+*.tmp
+*~
