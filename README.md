@@ -1,8 +1,6 @@
 # Marketing Measurement & Optimization
 ### From Marketing Effectiveness to Strategic Investment Decisions
 
-![Marketing Measurement Architecture](outputs/Finalized_Model_Architecture.png)
-
 **Custom Bayesian MMM | Predictive Intelligence | Channel Response Dynamics | Strategic Budget Optimization**
 
 ## Executive Summary
@@ -67,6 +65,10 @@ Time-series residual adjustments capture additional historical demand patterns w
 Channel-specific response curves, marginal ROAS, and practical business constraints translate measurement estimates into investment scenarios.
 
 **Measurement → Predictive Intelligence → Investment Decisions**
+
+### Measurement Architecture at a Glance
+
+![Marketing Measurement Architecture](outputs/Finalized_Model_Architecture.png)
 
 ### Progressive Model Development
 
